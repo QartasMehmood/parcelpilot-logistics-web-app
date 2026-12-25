@@ -2,7 +2,7 @@ import { useState } from "react";
 import { ArrowRight, ArrowUpRight, Box, Check, Clock3, MapPin, PackageCheck, Sparkles, Truck, Zap } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import MarketingHeader from "../components/layout/MarketingHeader.jsx";
-import { Button, WordmarkArrow } from "../components/ui/Brand.jsx";
+import { Brand, Button, WordmarkArrow } from "../components/ui/Brand.jsx";
 
 const serviceSteps = [
   { icon: Box, n: "01", title: "Tell us what’s moving", body: "A few details are all we need. Your price is clear before you book." },
